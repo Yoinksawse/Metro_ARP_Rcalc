@@ -42,25 +42,6 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "MP25_RAIL_STN/39",
-    "city": "singapore",
-    "rail_category": "lrt",
-    "name": "Beach",
-    "grnd_level": "ABOVEGROUND",
-    "source": "URA Master Plan 2025 Rail Station Layer",
-    "merged_from": 1
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     103.8180155,
-     1.2515812
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "id": "MP25_RAIL_STN/184",
     "city": "singapore",
     "rail_category": "lrt",
@@ -245,25 +226,6 @@
     "coordinates": [
      103.8762696,
      1.3919441
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "MP25_RAIL_STN/38",
-    "city": "singapore",
-    "rail_category": "lrt",
-    "name": "Imbiah",
-    "grnd_level": "ABOVEGROUND",
-    "source": "URA Master Plan 2025 Rail Station Layer",
-    "merged_from": 1
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     103.8195228,
-     1.2539395
     ]
    }
   },
@@ -568,25 +530,6 @@
     "coordinates": [
      103.8904288,
      1.3867475
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "MP25_RAIL_STN/9",
-    "city": "singapore",
-    "rail_category": "lrt",
-    "name": "Resorts World",
-    "grnd_level": "ABOVEGROUND",
-    "source": "URA Master Plan 2025 Rail Station Layer",
-    "merged_from": 1
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     103.8210611,
-     1.2554474
     ]
    }
   },

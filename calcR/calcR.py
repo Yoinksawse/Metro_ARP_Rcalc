@@ -85,7 +85,7 @@ for i, n in enumerate(names):
     sel = stn_zone == i
     if sel.any():
         raw = d_k[sel].mean()
-        R = min(raw, R_MAX); note = "capped" if raw > R_MAX else ""
+        R = min(raw / 2.0, R_MAX); note = "capped" if raw / 2.0 > R_MAX else ""
     else:
         raw, R, note = np.nan, R_MAX, "no stations -> cap"
     R_zone[i] = R
