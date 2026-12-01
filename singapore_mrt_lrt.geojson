@@ -1,0 +1,4585 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "city": "singapore",
+    "source": "malaysia-singapore-brunei-261128.osm.pbf"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8829087,
+          1.3164515
+        ]
+      },
+      "properties": {
+        "id": "node/206477134",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Aljunied",
+        "name_en": "Aljunied",
+        "name_zh": "阿裕尼",
+        "name_ja": "アルジュニード",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8713388,
+          1.3114669
+        ]
+      },
+      "properties": {
+        "id": "node/206493462",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Kallang",
+        "name_en": "Kallang",
+        "name_zh": "加冷",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8449359,
+          1.3817905
+        ]
+      },
+      "properties": {
+        "id": "node/206529415",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Yio Chu Kang",
+        "name_en": "Yio Chu Kang",
+        "name_zh": "杨厝港",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9302175,
+          1.3239666
+        ]
+      },
+      "properties": {
+        "id": "node/207725957",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bedok",
+        "name_en": "Bedok",
+        "name_zh": "勿洛",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8167692,
+          1.2896353
+        ]
+      },
+      "properties": {
+        "id": "node/208526059",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Redhill",
+        "name_en": "Redhill",
+        "name_zh": "红山",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8060366,
+          1.2946226
+        ]
+      },
+      "properties": {
+        "id": "node/208527368",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Queenstown",
+        "name_en": "Queenstown",
+        "name_zh": "女皇镇",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7983085,
+          1.3024428
+        ]
+      },
+      "properties": {
+        "id": "node/209390589",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Commonwealth",
+        "name_en": "Commonwealth",
+        "name_zh": "联邦",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7786108,
+          1.3114155
+        ]
+      },
+      "properties": {
+        "id": "node/209451013",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Dover",
+        "name_en": "Dover",
+        "name_zh": "杜弗",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7422939,
+          1.333108
+        ]
+      },
+      "properties": {
+        "id": "node/209451066",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Jurong East",
+        "name_en": "Jurong East",
+        "name_zh": "裕廊东",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7325474,
+          1.3424141
+        ]
+      },
+      "properties": {
+        "id": "node/209451088",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Chinese Garden",
+        "name_en": "Chinese Garden",
+        "name_zh": "裕华园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7206931,
+          1.34425
+        ]
+      },
+      "properties": {
+        "id": "node/209451110",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Lakeside",
+        "name_en": "Lakeside",
+        "name_zh": "湖畔",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8973612,
+          1.3840465
+        ]
+      },
+      "properties": {
+        "id": "node/268259662",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Ranggung",
+        "name_en": "Ranggung",
+        "name_zh": "兰岗",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7058124,
+          1.3385504
+        ]
+      },
+      "properties": {
+        "id": "node/385877670",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Boon Lay",
+        "name_en": "Boon Lay",
+        "name_zh": "文礼",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6974103,
+          1.3375884
+        ]
+      },
+      "properties": {
+        "id": "node/385878107",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Pioneer",
+        "name_en": "Pioneer",
+        "name_zh": "先驱",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6782221,
+          1.327735
+        ]
+      },
+      "properties": {
+        "id": "node/385878948",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Joo Koon",
+        "name_en": "Joo Koon",
+        "name_zh": "裕群",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8937904,
+          1.3962917
+        ]
+      },
+      "properties": {
+        "id": "node/390912052",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Cheng Lim",
+        "name_en": "Cheng Lim",
+        "name_zh": "振林",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8892243,
+          1.3971948
+        ]
+      },
+      "properties": {
+        "id": "node/390918399",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Farmway",
+        "name_en": "Farmway",
+        "name_zh": "农道",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8762794,
+          1.3919037
+        ]
+      },
+      "properties": {
+        "id": "node/391187489",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Fernvale",
+        "name_en": "Fernvale",
+        "name_zh": "芬微",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.881246,
+          1.3982038
+        ]
+      },
+      "properties": {
+        "id": "node/391188031",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Kupang",
+        "name_en": "Kupang",
+        "name_zh": "古邦",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8756345,
+          1.3973334
+        ]
+      },
+      "properties": {
+        "id": "node/391188200",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Thanggam",
+        "name_en": "Thanggam",
+        "name_zh": "丹甘",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8800319,
+          1.3920846
+        ]
+      },
+      "properties": {
+        "id": "node/391189258",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Layar",
+        "name_en": "Layar",
+        "name_zh": "拉雅",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8858267,
+          1.3894081
+        ]
+      },
+      "properties": {
+        "id": "node/391189922",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Tongkang",
+        "name_en": "Tongkang",
+        "name_zh": "同港",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8905331,
+          1.3867294
+        ]
+      },
+      "properties": {
+        "id": "node/391190166",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Renjong",
+        "name_en": "Renjong",
+        "name_zh": "仁宗",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6606551,
+          1.3196353
+        ]
+      },
+      "properties": {
+        "id": "node/1547412240",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Gul Circle",
+        "name_en": "Gul Circle",
+        "name_zh": "卡尔圈",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6489064,
+          1.3211582
+        ]
+      },
+      "properties": {
+        "id": "node/1547515539",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tuas Crescent",
+        "name_en": "Tuas Crescent",
+        "name_zh": "大士弯",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6395694,
+          1.3300518
+        ]
+      },
+      "properties": {
+        "id": "node/1547519833",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tuas West Road",
+        "name_en": "Tuas West Road",
+        "name_zh": "大士西路",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6367718,
+          1.3402939
+        ]
+      },
+      "properties": {
+        "id": "node/1547550796",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tuas Link",
+        "name_en": "Tuas Link",
+        "name_zh": "大士连路",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9129269,
+          1.3210321
+        ]
+      },
+      "properties": {
+        "id": "node/1619228568",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Kembangan",
+        "name_en": "Kembangan",
+        "name_zh": "景万岸",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.953371,
+          1.3431881
+        ]
+      },
+      "properties": {
+        "id": "node/1767623973",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Simei",
+        "name_en": "Simei",
+        "name_zh": "四美",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7495906,
+          1.3490572
+        ]
+      },
+      "properties": {
+        "id": "node/1839617627",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bukit Batok",
+        "name_en": "Bukit Batok",
+        "name_zh": "武吉巴督",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8009592,
+          1.4406369
+        ]
+      },
+      "properties": {
+        "id": "node/1840733395",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Admiralty",
+        "name_en": "Admiralty",
+        "name_zh": "海军部",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7518249,
+          1.3588929
+        ]
+      },
+      "properties": {
+        "id": "node/1840733403",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bukit Gombak",
+        "name_en": "Bukit Gombak",
+        "name_zh": "武吉甘柏",
+        "name_ja": "ブキ・ゴンバック駅",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7619891,
+          1.4252189
+        ]
+      },
+      "properties": {
+        "id": "node/1840733423",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Kranji",
+        "name_en": "Kranji",
+        "name_zh": "克兰芝",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7741243,
+          1.4325704
+        ]
+      },
+      "properties": {
+        "id": "node/1840733426",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Marsiling",
+        "name_en": "Marsiling",
+        "name_zh": "马西岭",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8200555,
+          1.4490928
+        ]
+      },
+      "properties": {
+        "id": "node/1840733438",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Sembawang",
+        "name_en": "Sembawang",
+        "name_zh": "三巴旺",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7474009,
+          1.3974608
+        ]
+      },
+      "properties": {
+        "id": "node/1840733455",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Yew Tee",
+        "name_en": "Yew Tee",
+        "name_zh": "油池",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8350282,
+          1.4293839
+        ]
+      },
+      "properties": {
+        "id": "node/1840733456",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Yishun",
+        "name_en": "Yishun",
+        "name_zh": "义顺",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.905418,
+          1.3880083
+        ]
+      },
+      "properties": {
+        "id": "node/1840734571",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Bakau",
+        "name_en": "Bakau",
+        "name_zh": "码高",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9004349,
+          1.394518
+        ]
+      },
+      "properties": {
+        "id": "node/1840734575",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Compassvale",
+        "name_en": "Compassvale",
+        "name_zh": "康埔桦",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9022055,
+          1.3839286
+        ]
+      },
+      "properties": {
+        "id": "node/1840734595",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Kangkar",
+        "name_en": "Kangkar",
+        "name_zh": "港脚",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9059729,
+          1.3914749
+        ]
+      },
+      "properties": {
+        "id": "node/1840734605",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Rumbia",
+        "name_en": "Rumbia",
+        "name_zh": "棕美",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.744325,
+          1.3853167
+        ]
+      },
+      "properties": {
+        "id": "node/2440006258",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Choa Chu Kang",
+        "name_en": "Choa Chu Kang",
+        "name_zh": "蔡厝港",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9028891,
+          1.3198016
+        ]
+      },
+      "properties": {
+        "id": "node/2957207984",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Eunos",
+        "name_en": "Eunos",
+        "name_zh": "友诺士",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8330179,
+          1.4173597
+        ]
+      },
+      "properties": {
+        "id": "node/4538914740",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Khatib",
+        "name_en": "Khatib",
+        "name_zh": "卡迪",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7395472,
+          1.3456411
+        ]
+      },
+      "properties": {
+        "id": "node/5629901679",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bukit Batok West",
+        "name_en": "Bukit Batok West",
+        "name_zh": "武吉巴督西",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7334543,
+          1.3573381
+        ]
+      },
+      "properties": {
+        "id": "node/5629901708",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tengah Plantation",
+        "name_en": "Tengah Plantation",
+        "name_zh": "登加种植",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7368054,
+          1.3522936
+        ]
+      },
+      "properties": {
+        "id": "node/5629901713",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tengah Park",
+        "name_en": "Tengah Park",
+        "name_zh": "登加园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6918893,
+          1.3506557
+        ]
+      },
+      "properties": {
+        "id": "node/5629903684",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tawas",
+        "name_en": "Tawas",
+        "name_zh": "大华士",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6981073,
+          1.3483481
+        ]
+      },
+      "properties": {
+        "id": "node/5629903700",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Gek Poh",
+        "name_en": "Gek Poh",
+        "name_zh": "玉宝",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7448363,
+          1.3205275
+        ]
+      },
+      "properties": {
+        "id": "node/5629903715",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Pandan Reservoir",
+        "name_en": "Pandan Reservoir",
+        "name_zh": "班丹蓄水池",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6786291,
+          1.3430157
+        ]
+      },
+      "properties": {
+        "id": "node/5629903933",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Peng Kang Hill",
+        "name_en": "Peng Kang Hill",
+        "name_zh": "秉光山",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6809758,
+          1.3485314
+        ]
+      },
+      "properties": {
+        "id": "node/5629903986",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Nanyang Crescent",
+        "name_en": "Nanyang Crescent",
+        "name_zh": "南洋弯",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6866009,
+          1.3537008
+        ]
+      },
+      "properties": {
+        "id": "node/5629903991",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Nanyang Gateway",
+        "name_en": "Nanyang Gateway",
+        "name_zh": "南洋门",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7451883,
+          1.3263481
+        ]
+      },
+      "properties": {
+        "id": "node/5629904028",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Jurong Town Hall",
+        "name_en": "Jurong Town Hall",
+        "name_zh": "裕廊镇大会堂",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7425268,
+          1.3399496
+        ]
+      },
+      "properties": {
+        "id": "node/5629904070",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Toh Guan",
+        "name_en": "Toh Guan",
+        "name_zh": "卓源",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7103341,
+          1.3131494
+        ]
+      },
+      "properties": {
+        "id": "node/5629904186",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Jurong Pier",
+        "name_en": "Jurong Pier",
+        "name_zh": "裕廊渡头",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7102155,
+          1.3185911
+        ]
+      },
+      "properties": {
+        "id": "node/5629904201",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Jurong Hill",
+        "name_en": "Jurong Hill",
+        "name_zh": "裕廊山",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7092472,
+          1.325406
+        ]
+      },
+      "properties": {
+        "id": "node/5629904220",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tukang",
+        "name_en": "Tukang",
+        "name_zh": "都康",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7085878,
+          1.3327314
+        ]
+      },
+      "properties": {
+        "id": "node/5629904413",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Enterprise",
+        "name_en": "Enterprise",
+        "name_zh": "事业",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7082891,
+          1.3491904
+        ]
+      },
+      "properties": {
+        "id": "node/5629904462",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Jurong West",
+        "name_en": "Jurong West",
+        "name_zh": "裕廊西",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7138458,
+          1.3529982
+        ]
+      },
+      "properties": {
+        "id": "node/5629904470",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Corporation",
+        "name_en": "Corporation",
+        "name_zh": "企业",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7300838,
+          1.3663957
+        ]
+      },
+      "properties": {
+        "id": "node/5629904473",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tengah",
+        "name_en": "Tengah",
+        "name_zh": "登加",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7261176,
+          1.358065
+        ]
+      },
+      "properties": {
+        "id": "node/5629904474",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Hong Kah",
+        "name_en": "Hong Kah",
+        "name_zh": "丰嘉",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7399997,
+          1.379215
+        ]
+      },
+      "properties": {
+        "id": "node/5629904494",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Choa Chu Kang West",
+        "name_en": "Choa Chu Kang West",
+        "name_zh": "蔡厝港西",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7023562,
+          1.3458098
+        ]
+      },
+      "properties": {
+        "id": "node/5629904571",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bahar Junction",
+        "name_en": "Bahar Junction",
+        "name_zh": "巴哈路口",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8495228,
+          1.3700803
+        ]
+      },
+      "properties": {
+        "id": "node/7678872567",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Ang Mo Kio",
+        "name_en": "Ang Mo Kio",
+        "name_zh": "宏茂桥",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8215518,
+          1.265362
+        ]
+      },
+      "properties": {
+        "id": "node/10538809251",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "HarbourFront",
+        "name_en": "HarbourFront",
+        "name_zh": "港湾",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7621858,
+          1.4662412
+        ]
+      },
+      "properties": {
+        "id": "node/13377979326",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Bukit Chagar",
+        "name_en": "Bukit Chagar",
+        "name_zh": "武吉查卡",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.749327,
+          1.3487303
+        ]
+      },
+      "properties": {
+        "id": "way/22875450",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bukit Batok",
+        "name_en": "",
+        "name_zh": "武吉巴督",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8494691,
+          1.3700739
+        ]
+      },
+      "properties": {
+        "id": "way/37329685",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Ang Mo Kio",
+        "name_en": "",
+        "name_zh": "宏茂桥",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8010183,
+          1.4404991
+        ]
+      },
+      "properties": {
+        "id": "way/154154102",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Admiralty",
+        "name_en": "",
+        "name_zh": "海军部",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8755018,
+          1.3029644
+        ]
+      },
+      "properties": {
+        "id": "way/172473528",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Stadium",
+        "name_en": "Stadium",
+        "name_zh": "体育场",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.747329,
+          1.3976085
+        ]
+      },
+      "properties": {
+        "id": "way/173131868",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Yew Tee",
+        "name_en": "",
+        "name_zh": "油池",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.98858,
+          1.3574756
+        ]
+      },
+      "properties": {
+        "id": "way/231290543",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Changi Airport",
+        "name_en": "Changi Airport",
+        "name_zh": "樟宜机场",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9420759,
+          1.3129696
+        ]
+      },
+      "properties": {
+        "id": "way/298087542",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bayshore",
+        "name_en": "Bayshore",
+        "name_zh": "碧湾",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.949045,
+          1.3166451
+        ]
+      },
+      "properties": {
+        "id": "way/298087544",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bedok South",
+        "name_en": "Bedok South",
+        "name_zh": "勿洛南",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8681086,
+          1.2793879
+        ]
+      },
+      "properties": {
+        "id": "way/298087552",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Gardens by the Bay",
+        "name_en": "Gardens by the Bay",
+        "name_zh": "滨海湾花园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8333072,
+          1.2944568
+        ]
+      },
+      "properties": {
+        "id": "way/298087553",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Great World",
+        "name_en": "Great World",
+        "name_zh": "大世界",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8336253,
+          1.2886259
+        ]
+      },
+      "properties": {
+        "id": "way/298087555",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Havelock",
+        "name_en": "Havelock",
+        "name_zh": "合乐",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8734236,
+          1.297381
+        ]
+      },
+      "properties": {
+        "id": "way/298087557",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tanjong Rhu",
+        "name_en": "Tanjong Rhu",
+        "name_zh": "丹戎禺",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8857154,
+          1.2980453
+        ]
+      },
+      "properties": {
+        "id": "way/298087559",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Katong Park",
+        "name_en": "Katong Park",
+        "name_zh": "加东公园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8367605,
+          1.3845246
+        ]
+      },
+      "properties": {
+        "id": "way/298087561",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Lentor",
+        "name_en": "Lentor",
+        "name_zh": "伦多",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8551401,
+          1.2753437
+        ]
+      },
+      "properties": {
+        "id": "way/298087574",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Marina Bay",
+        "name_en": "Marina Bay",
+        "name_zh": "滨海湾",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8628524,
+          1.2742605
+        ]
+      },
+      "properties": {
+        "id": "way/298087575",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Marina South",
+        "name_en": "Marina South",
+        "name_zh": "滨海南",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9068077,
+          1.3037182
+        ]
+      },
+      "properties": {
+        "id": "way/298087577",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Marine Parade",
+        "name_en": "Marine Parade",
+        "name_zh": "马林百列",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9148058,
+          1.3066745
+        ]
+      },
+      "properties": {
+        "id": "way/298087578",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Marine Terrace",
+        "name_en": "Marine Terrace",
+        "name_zh": "马林台",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8439009,
+          1.2806584
+        ]
+      },
+      "properties": {
+        "id": "way/298087579",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Maxwell",
+        "name_en": "",
+        "name_zh": "麦士威",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8368291,
+          1.3721609
+        ]
+      },
+      "properties": {
+        "id": "way/298087580",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Mayflower",
+        "name_en": "Mayflower",
+        "name_zh": "美华",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8352893,
+          1.3285625
+        ]
+      },
+      "properties": {
+        "id": "way/298087581",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Mount Pleasant",
+        "name_en": "Mount Pleasant",
+        "name_zh": "快乐山",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8191187,
+          1.3067572
+        ]
+      },
+      "properties": {
+        "id": "way/298087582",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Napier",
+        "name_en": "Napier",
+        "name_zh": "纳比雅",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8236608,
+          1.3035594
+        ]
+      },
+      "properties": {
+        "id": "way/298087583",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Orchard Boulevard",
+        "name_en": "Orchard Boulevard",
+        "name_zh": "乌节大道",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8315913,
+          1.3033174
+        ]
+      },
+      "properties": {
+        "id": "way/298087585",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Orchard",
+        "name_en": "Orchard",
+        "name_zh": "乌节",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8508206,
+          1.2774937
+        ]
+      },
+      "properties": {
+        "id": "way/298087589",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Shenton Way",
+        "name_en": "Shenton Way",
+        "name_zh": "珊顿道",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9299799,
+          1.3099405
+        ]
+      },
+      "properties": {
+        "id": "way/298087592",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Siglap",
+        "name_en": "Siglap",
+        "name_zh": "实乞纳",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8178102,
+          1.3981758
+        ]
+      },
+      "properties": {
+        "id": "way/298087594",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Springleaf",
+        "name_en": "Springleaf",
+        "name_zh": "春叶",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.825747,
+          1.3201035
+        ]
+      },
+      "properties": {
+        "id": "way/298087596",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Stevens",
+        "name_en": "Stevens",
+        "name_zh": "史蒂芬",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9568738,
+          1.3202394
+        ]
+      },
+      "properties": {
+        "id": "way/298087598",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Sungei Bedok",
+        "name_en": "Sungei Bedok",
+        "name_zh": "双溪勿洛",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8330691,
+          1.3542831
+        ]
+      },
+      "properties": {
+        "id": "way/298087600",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Upper Thomson",
+        "name_en": "Upper Thomson",
+        "name_zh": "汤申路上段",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8340983,
+          1.363252
+        ]
+      },
+      "properties": {
+        "id": "way/298087602",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bright Hill",
+        "name_en": "Bright Hill",
+        "name_zh": "光明山",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7855926,
+          1.4483437
+        ]
+      },
+      "properties": {
+        "id": "way/298087604",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Woodlands North",
+        "name_en": "Woodlands North",
+        "name_zh": "兀兰北",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7938408,
+          1.4271677
+        ]
+      },
+      "properties": {
+        "id": "way/298087605",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Woodlands South",
+        "name_en": "Woodlands South",
+        "name_zh": "兀兰南",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7875683,
+          1.4362657
+        ]
+      },
+      "properties": {
+        "id": "way/298087607",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Woodlands",
+        "name_en": "Woodlands",
+        "name_zh": "兀兰",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9436506,
+          1.3547028
+        ]
+      },
+      "properties": {
+        "id": "way/397901195",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tampines",
+        "name_en": "Tampines",
+        "name_zh": "淡滨尼",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8629619,
+          1.313624
+        ]
+      },
+      "properties": {
+        "id": "way/398116869",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bendemeer",
+        "name_en": "Bendemeer",
+        "name_zh": "明地迷亚",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9089836,
+          1.3351558
+        ]
+      },
+      "properties": {
+        "id": "way/398116872",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Kaki Bukit",
+        "name_en": "Kaki Bukit",
+        "name_zh": "加基武吉",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8296504,
+          1.4430876
+        ]
+      },
+      "properties": {
+        "id": "way/429057527",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Canberra",
+        "name_en": "Canberra",
+        "name_zh": "坎贝拉",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8687412,
+          1.2910499
+        ]
+      },
+      "properties": {
+        "id": "way/467689347",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Founders' Memorial",
+        "name_en": "Founders' Memorial",
+        "name_zh": "建国元勋纪念堂",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8832197,
+          1.3269536
+        ]
+      },
+      "properties": {
+        "id": "way/534060662",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Mattar",
+        "name_en": "Mattar",
+        "name_zh": "玛达",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.889681,
+          1.32621
+        ]
+      },
+      "properties": {
+        "id": "way/534060665",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "MacPherson",
+        "name_en": "MacPherson",
+        "name_zh": "麦波申",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8993007,
+          1.3299032
+        ]
+      },
+      "properties": {
+        "id": "way/534060668",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Ubi",
+        "name_en": "Ubi",
+        "name_zh": "乌美",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9384122,
+          1.3457098
+        ]
+      },
+      "properties": {
+        "id": "way/534060671",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tampines West",
+        "name_en": "Tampines West",
+        "name_zh": "淡滨尼西",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9549439,
+          1.3559717
+        ]
+      },
+      "properties": {
+        "id": "way/534060674",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tampines East",
+        "name_en": "Tampines East",
+        "name_zh": "淡滨尼东",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9613529,
+          1.3416924
+        ]
+      },
+      "properties": {
+        "id": "way/534060678",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Upper Changi",
+        "name_en": "Upper Changi",
+        "name_zh": "樟宜上段",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9620111,
+          1.3348916
+        ]
+      },
+      "properties": {
+        "id": "way/534060681",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Expo",
+        "name_en": "Expo",
+        "name_zh": "博览",
+        "name_ja": "エキスポ駅",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9180098,
+          1.3347548
+        ]
+      },
+      "properties": {
+        "id": "way/534060687",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bedok North",
+        "name_en": "Bedok North",
+        "name_zh": "勿洛北",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7868361,
+          1.4370762
+        ]
+      },
+      "properties": {
+        "id": "way/545095348",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Woodlands",
+        "name_en": "",
+        "name_zh": "兀兰",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9104558,
+          1.4150419
+        ]
+      },
+      "properties": {
+        "id": "way/557899832",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Punggol Coast",
+        "name_en": "Punggol Coast",
+        "name_zh": "榜鹅海岸",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9323756,
+          1.3365672
+        ]
+      },
+      "properties": {
+        "id": "way/607376584",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bedok Reservoir",
+        "name_en": "Bedok Reservoir",
+        "name_zh": "勿洛蓄水池",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8717961,
+          1.321501
+        ]
+      },
+      "properties": {
+        "id": "way/627548969",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Geylang Bahru",
+        "name_en": "Geylang Bahru",
+        "name_zh": "芽笼峇鲁",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8459764,
+          1.2766174
+        ]
+      },
+      "properties": {
+        "id": "way/640462128",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tanjong Pagar",
+        "name_en": "Tanjong Pagar",
+        "name_zh": "丹戎巴葛",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8398269,
+          1.3375467
+        ]
+      },
+      "properties": {
+        "id": "way/663177167",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Caldecott",
+        "name_en": "Caldecott",
+        "name_zh": "加利谷",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8629091,
+          1.2712762
+        ]
+      },
+      "properties": {
+        "id": "way/665451220",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Marina South Pier",
+        "name_en": "Marina South Pier",
+        "name_zh": "滨海南码头",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8491828,
+          1.3510837
+        ]
+      },
+      "properties": {
+        "id": "way/665452427",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bishan",
+        "name_en": "Bishan",
+        "name_zh": "碧山",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8467779,
+          1.3406548
+        ]
+      },
+      "properties": {
+        "id": "way/665452428",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Braddell",
+        "name_en": "Braddell",
+        "name_zh": "布莱德",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8379368,
+          1.3128587
+        ]
+      },
+      "properties": {
+        "id": "way/665452941",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Newton",
+        "name_en": "Newton",
+        "name_zh": "纽顿",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9730904,
+          1.3721543
+        ]
+      },
+      "properties": {
+        "id": "way/711069359",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Loyang",
+        "name_en": "Loyang",
+        "name_zh": "罗央",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9602302,
+          1.3672938
+        ]
+      },
+      "properties": {
+        "id": "way/711069360",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Pasir Ris East",
+        "name_en": "Pasir Ris East",
+        "name_zh": "巴西立东",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9380343,
+          1.3693233
+        ]
+      },
+      "properties": {
+        "id": "way/715734164",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tampines North",
+        "name_en": "Tampines North",
+        "name_zh": "淡滨尼北",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8454839,
+          1.2994626
+        ]
+      },
+      "properties": {
+        "id": "way/739472746",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Dhoby Ghaut",
+        "name_en": "Dhoby Ghaut",
+        "name_zh": "多美歌",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8526061,
+          1.3039407
+        ]
+      },
+      "properties": {
+        "id": "way/739472747",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Rochor",
+        "name_en": "Rochor",
+        "name_zh": "梧槽",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8555103,
+          1.3053746
+        ]
+      },
+      "properties": {
+        "id": "way/739472748",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Jalan Besar",
+        "name_en": "Jalan Besar",
+        "name_zh": "惹兰勿刹",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7617056,
+          1.3790924
+        ]
+      },
+      "properties": {
+        "id": "way/743551048",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bukit Panjang",
+        "name_en": "Bukit Panjang",
+        "name_zh": "武吉班让",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.796147,
+          1.3119241
+        ]
+      },
+      "properties": {
+        "id": "way/743554288",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Holland Village",
+        "name_en": "Holland Village",
+        "name_zh": "荷兰村",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8075914,
+          1.317539
+        ]
+      },
+      "properties": {
+        "id": "way/743554290",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Farrer Road",
+        "name_en": "Farrer Road",
+        "name_zh": "花拉路",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8156041,
+          1.3222843
+        ]
+      },
+      "properties": {
+        "id": "way/743554291",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Botanic Gardens",
+        "name_en": "Botanic Gardens",
+        "name_zh": "植物园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8268517,
+          1.2861499
+        ]
+      },
+      "properties": {
+        "id": "way/743561351",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tiong Bahru",
+        "name_en": "Tiong Bahru",
+        "name_zh": "中峇鲁",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8515906,
+          1.2834814
+        ]
+      },
+      "properties": {
+        "id": "way/743563592",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Raffles Place",
+        "name_en": "Raffles Place",
+        "name_zh": "萊佛士坊",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8561151,
+          1.3001942
+        ]
+      },
+      "properties": {
+        "id": "way/743564833",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bugis",
+        "name_en": "Bugis",
+        "name_zh": "武吉士",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8492705,
+          1.3069209
+        ]
+      },
+      "properties": {
+        "id": "way/743566214",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Little India",
+        "name_en": "Little India",
+        "name_zh": "小印度",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8543759,
+          1.3123306
+        ]
+      },
+      "properties": {
+        "id": "way/743566215",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Farrer Park",
+        "name_en": "Farrer Park",
+        "name_zh": "花拉公园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8616502,
+          1.3193967
+        ]
+      },
+      "properties": {
+        "id": "way/743566216",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Boon Keng",
+        "name_en": "Boon Keng",
+        "name_zh": "文庆",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8629593,
+          1.3074025
+        ]
+      },
+      "properties": {
+        "id": "way/743596794",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Lavender",
+        "name_en": "Lavender",
+        "name_zh": "劳明达",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8525985,
+          1.2795551
+        ]
+      },
+      "properties": {
+        "id": "way/743599218",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Downtown",
+        "name_en": "Downtown",
+        "name_zh": "市中心",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8438703,
+          1.2845418
+        ]
+      },
+      "properties": {
+        "id": "way/743599219",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Chinatown",
+        "name_en": "Chinatown",
+        "name_zh": "牛车水",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8463848,
+          1.2880827
+        ]
+      },
+      "properties": {
+        "id": "way/743599220",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Clarke Quay",
+        "name_en": "Clarke Quay",
+        "name_zh": "克拉码头",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8525629,
+          1.2930849
+        ]
+      },
+      "properties": {
+        "id": "way/743621008",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "City Hall",
+        "name_en": "City Hall",
+        "name_zh": "政府大廈",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8484312,
+          1.2822298
+        ]
+      },
+      "properties": {
+        "id": "way/743622458",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Telok Ayer",
+        "name_en": "Telok Ayer",
+        "name_zh": "直落亚逸",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8595745,
+          1.2824625
+        ]
+      },
+      "properties": {
+        "id": "way/743622459",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bayfront",
+        "name_en": "Bayfront",
+        "name_zh": "海湾舫",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8690203,
+          1.3315033
+        ]
+      },
+      "properties": {
+        "id": "way/743648499",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Potong Pasir",
+        "name_en": "Potong Pasir",
+        "name_zh": "波东巴西",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8707908,
+          1.3388936
+        ]
+      },
+      "properties": {
+        "id": "way/743648500",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Woodleigh",
+        "name_en": "Woodleigh",
+        "name_zh": "兀里",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8731207,
+          1.3500933
+        ]
+      },
+      "properties": {
+        "id": "way/743648501",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Serangoon",
+        "name_en": "Serangoon",
+        "name_zh": "实龙岗",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8851136,
+          1.3601723
+        ]
+      },
+      "properties": {
+        "id": "way/743648502",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Kovan",
+        "name_en": "Kovan",
+        "name_zh": "高文",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8797185,
+          1.3428667
+        ]
+      },
+      "properties": {
+        "id": "way/743648503",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bartley",
+        "name_en": "Bartley",
+        "name_zh": "巴特礼",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8885149,
+          1.3083419
+        ]
+      },
+      "properties": {
+        "id": "way/743648507",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Dakota",
+        "name_en": "Dakota",
+        "name_zh": "达科达",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7912967,
+          1.2761316
+        ]
+      },
+      "properties": {
+        "id": "way/743648511",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Pasir Panjang",
+        "name_en": "Pasir Panjang",
+        "name_zh": "巴西班让",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7646643,
+          1.3696273
+        ]
+      },
+      "properties": {
+        "id": "way/743648512",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Cashew",
+        "name_en": "Cashew",
+        "name_zh": "凯秀",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7675167,
+          1.3623058
+        ]
+      },
+      "properties": {
+        "id": "way/743648513",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Hillview",
+        "name_en": "Hillview",
+        "name_zh": "山景",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7758528,
+          1.3410345
+        ]
+      },
+      "properties": {
+        "id": "way/743648514",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Beauty World",
+        "name_en": "Beauty World",
+        "name_zh": "美世界",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8074728,
+          1.3257171
+        ]
+      },
+      "properties": {
+        "id": "way/743648515",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tan Kah Kee",
+        "name_en": "Tan Kah Kee",
+        "name_zh": "陈嘉庚",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8441648,
+          1.2924524
+        ]
+      },
+      "properties": {
+        "id": "way/743648516",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Fort Canning",
+        "name_en": "Fort Canning",
+        "name_zh": "福康宁",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84402,
+          1.3205989
+        ]
+      },
+      "properties": {
+        "id": "way/743655241",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Novena",
+        "name_en": "Novena",
+        "name_zh": "诺维娜",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8471833,
+          1.3327764
+        ]
+      },
+      "properties": {
+        "id": "way/743655242",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Toa Payoh",
+        "name_en": "Toa Payoh",
+        "name_zh": "大巴窑",
+        "name_ja": "トア・パヨ駅",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8507437,
+          1.2969212
+        ]
+      },
+      "properties": {
+        "id": "way/743763992",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bras Basah",
+        "name_en": "Bras Basah",
+        "name_zh": "百胜",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8387801,
+          1.3002921
+        ]
+      },
+      "properties": {
+        "id": "way/796380532",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Somerset",
+        "name_en": "Somerset",
+        "name_zh": "索美塞",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8930797,
+          1.3830664
+        ]
+      },
+      "properties": {
+        "id": "way/796799968",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Buangkok",
+        "name_en": "Buangkok",
+        "name_zh": "万国",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7905155,
+          1.3067829
+        ]
+      },
+      "properties": {
+        "id": "way/823046125",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Buona Vista",
+        "name_en": "Buona Vista",
+        "name_zh": "波那维斯达",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8922035,
+          1.3175453
+        ]
+      },
+      "properties": {
+        "id": "way/823759101",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Paya Lebar",
+        "name_en": "Paya Lebar",
+        "name_zh": "巴耶利峇",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8557081,
+          1.2931954
+        ]
+      },
+      "properties": {
+        "id": "way/823759102",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Esplanade",
+        "name_en": "Esplanade",
+        "name_zh": "滨海中心",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.860594,
+          1.2931878
+        ]
+      },
+      "properties": {
+        "id": "way/823759103",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Promenade",
+        "name_en": "Promenade",
+        "name_zh": "宝门廊",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8638519,
+          1.2998403
+        ]
+      },
+      "properties": {
+        "id": "way/823759104",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Nicoll Highway",
+        "name_en": "Nicoll Highway",
+        "name_zh": "尼诰大道",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8826871,
+          1.3064079
+        ]
+      },
+      "properties": {
+        "id": "way/823759105",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Mountbatten",
+        "name_en": "Mountbatten",
+        "name_zh": "蒙巴登",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8880734,
+          1.3355227
+        ]
+      },
+      "properties": {
+        "id": "way/823759106",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tai Seng",
+        "name_en": "Tai Seng",
+        "name_zh": "大成",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8639319,
+          1.3516376
+        ]
+      },
+      "properties": {
+        "id": "way/823759107",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Lorong Chuan",
+        "name_en": "Lorong Chuan",
+        "name_zh": "罗弄泉",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8393783,
+          1.3486306
+        ]
+      },
+      "properties": {
+        "id": "way/823759108",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Marymount",
+        "name_en": "Marymount",
+        "name_zh": "玛丽蒙",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7873867,
+          1.2996482
+        ]
+      },
+      "properties": {
+        "id": "way/823759109",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "one-north",
+        "name_en": "one-north",
+        "name_zh": "纬壹",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7845381,
+          1.2934443
+        ]
+      },
+      "properties": {
+        "id": "way/823759110",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Kent Ridge",
+        "name_en": "Kent Ridge",
+        "name_zh": "肯特岗",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7818764,
+          1.2825897
+        ]
+      },
+      "properties": {
+        "id": "way/823759111",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Haw Par Villa",
+        "name_en": "Haw Par Villa",
+        "name_zh": "虎豹别墅",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8030458,
+          1.2722912
+        ]
+      },
+      "properties": {
+        "id": "way/823789585",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Labrador Park",
+        "name_en": "Labrador Park",
+        "name_zh": "拉柏多公园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8097986,
+          1.2707812
+        ]
+      },
+      "properties": {
+        "id": "way/823789586",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Telok Blangah",
+        "name_en": "Telok Blangah",
+        "name_zh": "直落布兰雅",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8953942,
+          1.3915378
+        ]
+      },
+      "properties": {
+        "id": "way/824237598",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Sengkang",
+        "name_en": "Sengkang",
+        "name_zh": "盛港",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.783878,
+          1.335672
+        ]
+      },
+      "properties": {
+        "id": "way/824481775",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "King Albert Park",
+        "name_en": "King Albert Park",
+        "name_zh": "阿尔柏王园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7972656,
+          1.3308678
+        ]
+      },
+      "properties": {
+        "id": "way/824481777",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Sixth Avenue",
+        "name_en": "Sixth Avenue",
+        "name_zh": "第六道",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8501691,
+          1.2985735
+        ]
+      },
+      "properties": {
+        "id": "way/824481778",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bencoolen",
+        "name_en": "Bencoolen",
+        "name_zh": "明古连",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.0034282,
+          1.3702442
+        ]
+      },
+      "properties": {
+        "id": "way/824832472",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Aviation Park",
+        "name_en": "Aviation Park",
+        "name_zh": "航空园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9493724,
+          1.3710743
+        ]
+      },
+      "properties": {
+        "id": "way/824832473",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Pasir Ris",
+        "name_en": "Pasir Ris",
+        "name_zh": "巴西立",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8991395,
+          1.3622736
+        ]
+      },
+      "properties": {
+        "id": "way/824832474",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Defu",
+        "name_en": "Defu",
+        "name_zh": "德福",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Cross Island Line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8741987,
+          1.3704587
+        ]
+      },
+      "properties": {
+        "id": "way/824832476",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Serangoon North",
+        "name_en": "Serangoon North",
+        "name_zh": "实龙岗北",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8629983,
+          1.3700105
+        ]
+      },
+      "properties": {
+        "id": "way/824832477",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tavistock",
+        "name_en": "Tavistock",
+        "name_zh": "达维士笃",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8508002,
+          1.3692339
+        ]
+      },
+      "properties": {
+        "id": "way/824832478",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Ang Mo Kio",
+        "name_en": "Ang Mo Kio",
+        "name_zh": "宏茂桥",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8434413,
+          1.3652169
+        ]
+      },
+      "properties": {
+        "id": "way/824832479",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Teck Ghee",
+        "name_en": "Teck Ghee",
+        "name_zh": "德义",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8974607,
+          1.299569
+        ]
+      },
+      "properties": {
+        "id": "way/857650977",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tanjong Katong",
+        "name_en": "Tanjong Katong",
+        "name_zh": "丹戎加东",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8305504,
+          1.2704566
+        ]
+      },
+      "properties": {
+        "id": "way/1008913156",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Keppel",
+        "name_en": "Keppel",
+        "name_zh": "吉宝",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.836904,
+          1.2730758
+        ]
+      },
+      "properties": {
+        "id": "way/1008913157",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Cantonment",
+        "name_en": "",
+        "name_zh": "广东民",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8469725,
+          1.2732563
+        ]
+      },
+      "properties": {
+        "id": "way/1008913158",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Prince Edward Road",
+        "name_en": "Prince Edward Road",
+        "name_zh": "爱德华太子路",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8306716,
+          1.3338058
+        ]
+      },
+      "properties": {
+        "id": "way/1008913159",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Bukit Brown",
+        "name_en": "Bukit Brown",
+        "name_zh": "武吉布朗",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7941563,
+          1.3407577
+        ]
+      },
+      "properties": {
+        "id": "way/1096259938",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Turf City",
+        "name_en": "",
+        "name_zh": "马城",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7398272,
+          1.3270494
+        ]
+      },
+      "properties": {
+        "id": "way/1096259940",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Jurong Lake District",
+        "name_en": "",
+        "name_zh": "裕廊湖区",
+        "name_ja": "",
+        "station": "public_transport",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7827991,
+          1.3345733
+        ]
+      },
+      "properties": {
+        "id": "way/1096259941",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "King Albert Park",
+        "name_en": "",
+        "name_zh": "阿尔柏王园",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7768345,
+          1.3281711
+        ]
+      },
+      "properties": {
+        "id": "way/1096259942",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Maju",
+        "name_en": "",
+        "name_zh": "马裕",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7657983,
+          1.3162734
+        ]
+      },
+      "properties": {
+        "id": "way/1096259943",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Clementi",
+        "name_en": "Clementi",
+        "name_zh": "金文泰",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7579523,
+          1.3105549
+        ]
+      },
+      "properties": {
+        "id": "way/1096259944",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "West Coast",
+        "name_en": "",
+        "name_zh": "西海岸",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7869327,
+          1.4475638
+        ]
+      },
+      "properties": {
+        "id": "way/1101862890",
+        "city": "singapore",
+        "rail_category": "lrt",
+        "name": "Woodlands North RTS",
+        "name_en": "Woodlands North RTS",
+        "name_zh": "兀兰北捷运系统",
+        "name_ja": "",
+        "station": "light_rail",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9023589,
+          1.4052992
+        ]
+      },
+      "properties": {
+        "id": "way/1113644053",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Punggol",
+        "name_en": "Punggol",
+        "name_zh": "榜鹅",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "North East Line (NEL)/Punggol LRT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9156137,
+          1.3959666
+        ]
+      },
+      "properties": {
+        "id": "way/1113652042",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Riviera",
+        "name_en": "Riviera",
+        "name_zh": "里维拉",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9389979,
+          1.3830372
+        ]
+      },
+      "properties": {
+        "id": "way/1113659202",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Elias",
+        "name_en": "Elias",
+        "name_zh": "伊莱雅",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7690606,
+          1.3545197
+        ]
+      },
+      "properties": {
+        "id": "way/1218269603",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Hume",
+        "name_en": "Hume",
+        "name_zh": "谦道",
+        "name_ja": "",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9460594,
+          1.3271672
+        ]
+      },
+      "properties": {
+        "id": "way/1335904251",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Tanah Merah",
+        "name_en": "Tanah Merah",
+        "name_zh": "丹那美拉",
+        "name_ja": "タナ・メラ駅",
+        "station": "subway",
+        "railway": "station",
+        "network": "Mass Rapid Transit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6613223,
+          1.3170487
+        ]
+      },
+      "properties": {
+        "id": "way/1546945489",
+        "city": "singapore",
+        "rail_category": "mrt",
+        "name": "Gul Circle",
+        "name_en": "Gul Circle",
+        "name_zh": "卡尔圈",
+        "name_ja": "",
+        "station": "public_transport",
+        "railway": "station",
+        "network": ""
+      }
+    }
+  ]
+}
