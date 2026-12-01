@@ -1,0 +1,4527 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/19",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Bakau",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9055329,
+     1.3881051
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/88",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Bangkit",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7726715,
+     1.3800156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/39",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Beach",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8180155,
+     1.2515812
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/184",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Bukit Panjang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7630123,
+     1.3779163
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/18",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Cheng Lim",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8939092,
+     1.3962489
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/31",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Choa Chu Kang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.74454,
+     1.3848219
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/12",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Compassvale",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9005586,
+     1.3944788
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/7",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Coral Edge",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9125628,
+     1.3939263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/11",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Cove",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9059182,
+     1.3993617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/23",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Damai",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9085076,
+     1.4053161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/36",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Fajar",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7708381,
+     1.3845327
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/26",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Farmway",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8893744,
+     1.3971618
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/21",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Fernvale",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8762696,
+     1.3919441
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/38",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Imbiah",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8195228,
+     1.2539395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/35",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Jelepang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7645033,
+     1.3866967
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/17",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Kadaloor",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9164034,
+     1.3996386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/3",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Kangkar",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9022676,
+     1.3840309
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/30",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Keat Hong",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7490432,
+     1.3786121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/22",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Kupang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8813734,
+     1.3981976
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/14",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Layar",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8801628,
+     1.3920929
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/15",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Meridian",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9089897,
+     1.3968523
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/52",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Nibong",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9003033,
+     1.4117556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/13",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Oasis",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9126268,
+     1.4023508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/33",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Pending",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7712805,
+     1.3761265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/91",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Petir",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7666539,
+     1.3777548
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/29",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Phoenix",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7580368,
+     1.378625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/128",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Punggol",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9023931,
+     1.4051668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/4",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Punggol Point",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9065333,
+     1.4169108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/2",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Ranggung",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.897493,
+     1.3839215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/8",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Renjong",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8904288,
+     1.3867475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/9",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Resorts World",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8210611,
+     1.2554474
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/20",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Riviera",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9162209,
+     1.3946364
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/25",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Rumbia",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9058998,
+     1.3915646
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/191",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Sam Kee",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9048379,
+     1.4096128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/1",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Samudera",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9020822,
+     1.4158186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/34",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Segar",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7696533,
+     1.3877563
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/151",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Sengkang Central",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8954368,
+     1.3915745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/37",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Senja",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7623557,
+     1.3826991
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/16",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Soo Teck",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8972317,
+     1.4052096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/28",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "South View",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7452955,
+     1.3802983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/51",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Sumang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8985157,
+     1.4083534
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/24",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Teck Lee",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9066229,
+     1.4128738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/32",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Teck Whye",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7537014,
+     1.3766593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/6",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Thanggam",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8756644,
+     1.3974371
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/5",
+    "city": "singapore",
+    "rail_category": "lrt",
+    "name": "Tongkang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8859353,
+     1.3893388
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/195",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Admiralty",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8009751,
+     1.4405887
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/134",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Aljunied",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8829052,
+     1.3164335
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "148+71",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Ang Mo Kio",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8502529,
+     1.3696725
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/81",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Aviation Park",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.0035144,
+     1.3702114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/97",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bahar Junction",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7030322,
+     1.3461917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/161",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bartley",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8797229,
+     1.3428468
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/126",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bayfront",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8590751,
+     1.2818722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/217",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bayshore",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9418419,
+     1.3129365
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/114",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Beauty World",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7757959,
+     1.341227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/185",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bedok",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9301711,
+     1.3240113
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/112",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bedok North",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9178792,
+     1.3347557
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/111",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bedok Reservoir",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9322876,
+     1.3365987
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/215",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bedok South",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9492283,
+     1.3166457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/209",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bencoolen",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8502564,
+     1.2987383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/123",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bendemeer",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8629657,
+     1.3136595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "85+162",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bishan",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8486834,
+     1.3510485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/121",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Boon Keng",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8616843,
+     1.3194471
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "223+176",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Boon Lay",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7053201,
+     1.3383562
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "42+75",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Botanic Gardens",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8156204,
+     1.3222556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/160",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Braddell",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8467945,
+     1.3403575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/143",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bras Basah",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8506567,
+     1.29683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/66",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Brickland",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7496756,
+     1.3684012
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "68+271",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bright Hill",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8344733,
+     1.3632818
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/149",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Buangkok",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8930927,
+     1.3827716
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "199+207",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bugis",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8562696,
+     1.2999975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/178",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bukit Batok",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7495398,
+     1.3489967
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/106",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bukit Batok West",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7394987,
+     1.3456739
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/164",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bukit Brown",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8307079,
+     1.3337318
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/180",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bukit Gombak",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7519132,
+     1.358672
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/243",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Bukit Panjang",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7616817,
+     1.3790545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "122+82",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Buona Vista",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7902873,
+     1.306871
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "79+80",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Caldecott",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8398598,
+     1.3375387
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/53",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Canberra",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8295384,
+     1.4432346
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/40",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Cantonment",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8367466,
+     1.2730818
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/124",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Cashew",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7647011,
+     1.3693664
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/93",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Changi Airport",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9883479,
+     1.357319
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/270",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Changi Terminal 5",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.991968,
+     1.3243986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "240+206",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Chinatown",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8440041,
+     1.284498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/183",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Chinese Garden",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7328147,
+     1.342145
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "181+255",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Choa Chu Kang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7442419,
+     1.3852772
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/45",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Choa Chu Kang West",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7400115,
+     1.379221
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/198",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "City Hall",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8526081,
+     1.2929355
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/201",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Clarke Quay",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8466445,
+     1.2886057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "216+182",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Clementi",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7656013,
+     1.3159314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/170",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Commonwealth",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7982897,
+     1.3024476
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/257",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Corporation",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7138178,
+     1.3529696
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/109",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Dakota",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8886667,
+     1.3083751
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/267",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "De1",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7534454,
+     1.400638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/268",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "De2",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7490566,
+     1.4134087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/55",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Defu",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.898996,
+     1.3623402
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "140+141+142",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Dhoby Ghaut",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8458091,
+     1.2991489
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/230",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Dover",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7786499,
+     1.3113947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/203",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Downtown",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8528439,
+     1.279442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/86",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Elias",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9389697,
+     1.383463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/99",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Enterprise",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7085675,
+     1.3327315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/202",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Esplanade",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8556184,
+     1.2932724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/225",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Eunos",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9032541,
+     1.3197611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "135+246",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Expo",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9619611,
+     1.334898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/168",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Farrer Park",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8542722,
+     1.3124483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/171",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Farrer Road",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8074873,
+     1.3174545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/108",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Founders' Memorial",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8689327,
+     1.2909735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/237",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Garden By The Bay",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8679563,
+     1.2792005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/98",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Gek Poh",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6981152,
+     1.3483462
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/208",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Geylang Bahru",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8719003,
+     1.3215104
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/76",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Great World",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8334295,
+     1.2944679
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/214",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Gul Circle",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6607354,
+     1.3197032
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "173+174",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Harbourfront",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8215068,
+     1.2653107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/10",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Havelock",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.833594,
+     1.288442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/222",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Haw Par Villa",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7818191,
+     1.2825029
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/125",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Hillview",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7674235,
+     1.3623368
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/169",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Holland Village",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7962355,
+     1.3119456
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/69",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Hong Kah",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7260973,
+     1.3580131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "132+272",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Hougang",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8917507,
+     1.3712151
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/228",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Hume",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7691014,
+     1.3545108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/146",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Jalan Besar",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8554312,
+     1.3053767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/175",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Joo Koon",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6782817,
+     1.3277449
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "49+50",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Jurong East",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7421078,
+     1.3330503
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/100",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Jurong Hill",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7101353,
+     1.3186247
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/96",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Jurong Lake District",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.73981,
+     1.3271604
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/101",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Jurong Pier",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7103972,
+     1.3131311
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/107",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Jurong Town Hall",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7452143,
+     1.326379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/46",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Jurong West",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7082643,
+     1.3491852
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/113",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Kaki Bukit",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9084555,
+     1.334963
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/92",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Kallang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8713088,
+     1.3114123
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/43",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Katong Park",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8862418,
+     1.2978011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/157",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Kembangan",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9129462,
+     1.321038
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/59",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Kent Ridge",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7845026,
+     1.293401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/250",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Keppel",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8302943,
+     1.2701719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/78",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Khatib",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8330337,
+     1.4175753
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "89+115",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "King Albert Park",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7830831,
+     1.3347418
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/153",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Kovan",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8850902,
+     1.3601799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/192",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Kranji",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7620587,
+     1.4251892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/172",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Labrador Park",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8029291,
+     1.2723235
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/177",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Lakeside",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7209674,
+     1.3442638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/83",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Lavender",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8628381,
+     1.3073717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/232",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Lentor",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8363393,
+     1.3849445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "144+145",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Little India",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8492796,
+     1.3071643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/152",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Lorong Chuan",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8641437,
+     1.3516198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/56",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Loyang",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9722256,
+     1.371404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "118+117",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Macpherson",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8898181,
+     1.3262293
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/90",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Maju",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7769246,
+     1.3281488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "235+197+204",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Marina Bay",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8549811,
+     1.2758094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/236",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Marina South",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8631123,
+     1.274204
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/245",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Marina South Pier",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8629089,
+     1.2713774
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/248",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Marine Parade",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9055066,
+     1.302866
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/252",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Marine Terrace",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9152649,
+     1.3067674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/193",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Marsiling",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7740418,
+     1.4325784
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/238",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Marymount",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8394093,
+     1.348778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/119",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Mattar",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8832526,
+     1.3268657
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/233",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Maxwell",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8439244,
+     1.2805964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/229",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Mayflower",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8367812,
+     1.3721081
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/67",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Mount Pleasant",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8350595,
+     1.3285471
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/158",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Mountbatten",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8825479,
+     1.3061938
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/104",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Nanyang Crescent",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6808019,
+     1.348406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/103",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Nanyang Gateway",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6866077,
+     1.3536888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/220",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Napier",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8190858,
+     1.3066657
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "261+262",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Newton",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8380382,
+     1.3129118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/167",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Nicoll Highway",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8636303,
+     1.2998028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/165",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Novena",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8438216,
+     1.3204301
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/269",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Ns6",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7487913,
+     1.4133735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/70",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "One North",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.78739,
+     1.2996514
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "139+187",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Orchard",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8318799,
+     1.3034604
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/186",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Orchard Boulevard",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8238499,
+     1.3026661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "65+218+188",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Outram Park",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.83925,
+     1.2808389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/41",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Pandan Reservoir",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7447988,
+     1.3204582
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/224",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Pasir Panjang",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7913423,
+     1.2762297
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "84+259",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Pasir Ris",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9493343,
+     1.3720098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/72",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Pasir Ris East",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9605496,
+     1.3670506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "138+227",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Paya Lebar",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8926695,
+     1.3177432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/105",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Peng Kang Hill",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6785572,
+     1.3432231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/27",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Pioneer",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6974129,
+     1.3375951
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/163",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Potong Pasir",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8690696,
+     1.3313874
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/251",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Prince Edward Road",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8472669,
+     1.2732407
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/205",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Promenade",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8609479,
+     1.2931439
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "150+87",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Punggol",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9024081,
+     1.4051648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/258",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Punggol Coast",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9102159,
+     1.4149388
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/221",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Queenstown",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8060459,
+     1.2946113
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/190",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Raffles Place",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8514552,
+     1.2840672
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/60",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Redhill",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8167735,
+     1.2896303
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/210",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "River Valley",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8442887,
+     1.2924032
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/264",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Riviera",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9156431,
+     1.3960799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/147",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Rochor",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8524388,
+     1.3039278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/196",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Sembawang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8201879,
+     1.4490675
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/129",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Sengkang",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.895416,
+     1.3915277
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "130+131",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Serangoon",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8730486,
+     1.3500741
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/74",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Serangoon North",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8739276,
+     1.3705662
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/234",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Shenton Way",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8506716,
+     1.2775905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/249",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Siglap",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9299154,
+     1.3098815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/58",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Simei",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9533768,
+     1.3431974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/127",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Sixth Avenue",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7972645,
+     1.3308016
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/200",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Somerset",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8390714,
+     1.30026
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/94",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Springleaf",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8179227,
+     1.398141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/166",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Stadium",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8753386,
+     1.302854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "133+226",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Stevens",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8258355,
+     1.3199007
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/44",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Sungei Bedok",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9572078,
+     1.320396
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/154",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tai Seng",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.888161,
+     1.3354531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "155+241",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tampines",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9440899,
+     1.3542205
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/244",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tampines East",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9548548,
+     1.3562123
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/265",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tampines North",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.938105,
+     1.3694495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/242",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tampines West",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9384344,
+     1.3455143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/136",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tan Kah Kee",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8073307,
+     1.3258724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/156",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tanah Merah",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9465456,
+     1.3272541
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/247",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tanjong Katong",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8974419,
+     1.2993705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/189",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tanjong Pagar",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8460133,
+     1.2766312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/253",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tanjong Rhu",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8734538,
+     1.2972453
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/57",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tavistock",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8632787,
+     1.3701972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/102",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tawas",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6918877,
+     1.3506581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/73",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Teck Ghee",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8436045,
+     1.3655366
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/239",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Telok Ayer",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8483172,
+     1.2822804
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/120",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Telok Blangah",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8097411,
+     1.2705818
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/231",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tengah",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7300135,
+     1.3663535
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/256",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tengah Park",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7367841,
+     1.3523262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/54",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tengah Plantation",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.733454,
+     1.3573321
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/62",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tiong Bahru",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8270317,
+     1.2862197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/159",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Toa Payoh",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8474439,
+     1.332668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/48",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Toh Guan",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7424793,
+     1.3399089
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/213",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tuas Crescent",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6489707,
+     1.3211384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/212",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tuas Link",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6367461,
+     1.3402703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/211",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tuas West Road",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.6395773,
+     1.3300372
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/47",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Tukang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.709249,
+     1.3254103
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/260",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Turf City",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7944262,
+     1.340914
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/116",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Ubi",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8992489,
+     1.3299553
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/254",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Upper Changi",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9614714,
+     1.3417404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/137",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Upper Thomson",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8328581,
+     1.354429
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/77",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "West Coast",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7582693,
+     1.31056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "61+194",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Woodlands",
+    "grnd_level": "ABOVEGROUND/UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7870556,
+     1.4364487
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "63+263",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Woodlands North",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7859678,
+     1.4483923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/64",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Woodlands South",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7938978,
+     1.4271152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/95",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Woodleigh",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8707945,
+     1.3391608
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/110",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Xilin",
+    "grnd_level": "UNDERGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.9648685,
+     1.3287345
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/179",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Yew Tee",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7474016,
+     1.3975496
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/219",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Yio Chu Kang",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.844808,
+     1.3817535
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "MP25_RAIL_STN/266",
+    "city": "singapore",
+    "rail_category": "mrt",
+    "name": "Yishun",
+    "grnd_level": "ABOVEGROUND",
+    "source": "URA Master Plan 2025 Rail Station Layer",
+    "merged_from": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8349737,
+     1.4295723
+    ]
+   }
+  }
+ ]
+}
