@@ -6,7 +6,8 @@ Method (Option B):
      (city-wide neighbours; falls back to nearest if only one other exists).
   2. R(zone) = mean of that distance over stations located inside the zone.
   3. R is capped at R_MAX (default 800 m). Zones without any station get R_MAX.
-  4. Every grid cell takes the R of the zone containing its centre.
+  4. R is also capped at R_MIN (default 400m) for some zones..
+  5. Every grid cell takes the R of the zone containing its centre.
 
 Only needs numpy, scipy, pillow, tifffile (no GDAL/geopandas).
 """
@@ -22,6 +23,7 @@ OUT_TIF = "catchment_R_3arcsec.tif"
 OUT_CSV = "catchment_R_by_zone.csv"
 ZONE_FIELD = "PLN_AREA_N"
 R_MAX   = 800.0            # metres, upper cap
+R_MIN   = 400.0
 K_NEIGHBOUR = 2            # 2nd nearest station
 RES     = 3.0 / 3600.0     # 3 arcsec in degrees
 NODATA  = -9999.0
@@ -85,13 +87,13 @@ for i, n in enumerate(names):
     sel = stn_zone == i
     if sel.any():
         raw = d_k[sel].mean()
-        R = min(raw / 2.0, R_MAX); note = "capped" if raw / 2.0 > R_MAX else ""
+        R = max(min(raw / 2.0, R_MAX), R_MIN)
     else:
-        raw, R, note = np.nan, R_MAX, "no stations -> cap"
+        raw, R, R_MAX
     R_zone[i] = R
-    rows.append([n, int(sel.sum()), None if np.isnan(raw) else round(raw, 1), round(R, 1), note])
+    rows.append([n, int(sel.sum()), None if np.isnan(raw) else round(raw, 1), round(R, 1)])
 with open(OUT_CSV, "w", newline="") as f:
-    w = csv.writer(f); w.writerow(["zone", "n_stations", "raw_mean_dist_m", "R_m", "note"]); w.writerows(sorted(rows))
+    w = csv.writer(f); w.writerow(["zone", "n_stations", "raw_mean_dist_m", "R_m"]); w.writerows(sorted(rows))
 
 # ---------------------------------------------------------------- raster grid (aligned to 3" multiples)
 allc = np.vstack([np.asarray(r) for z in zones for p in polys(z["geometry"]) for r in p[:1]])
